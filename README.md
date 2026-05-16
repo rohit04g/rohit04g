@@ -46,8 +46,16 @@ Passionate AIML Engineer with experience in building production-grade AI systems
 
 ## 💼 Experience
 
+### 🏢 AIML Engineer — Quest Global
+**April 2026 – Present**
+
+- Developing AIP Agents in Palantir Foundry
+- Creating automated Workflow in Palantir
+- Worked on AI Automation in Data Analytics
+- Working on Palantir Application Development and Data Engineering
+
 ### 🏢 AIML Engineer — PeopleTech Group
-**June 2025 – Present**
+**June 2025 – April 2026**
 
 - Developing production-grade AI/ML systems and scalable platforms
 - Building AI Agents using Palantir AIP and AI Studio
