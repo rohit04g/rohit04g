@@ -114,7 +114,7 @@ CGPA: 7.04
 
 - 📧 Email: rohit.gottimokkula@quest-global.com
 - 💼 LinkedIn: www.linkedin.com/in/gottimokkula-rohit
-- 🌐 Portfolio: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fsparkly-sundae-d2becf.netlify.app%2F&urlhash=14tf&mt=DwEWUipJm28P9htxruK9uuWdvH0CkXzGsa8-jecX1j1KxlJ2zYofwn7w6t33OlBz48Pu96GW6DZCRfcU7kY4vEbwEoLK&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BJBD0utLjQi%2BO6ywzPSIcug%3D%3D
+- 🌐 Portfolio: https://sparkly-sundae-d2becf.netlify.app/
 
 ---
 
